@@ -47,6 +47,10 @@ def volume_indication(data,candleInterval,backtesting_flag,tradeType):
         exit_after_candles = 40
         value_of_candle = 50000000
         enter_after_candles = 1
+    else:
+        exit_after_candles = 20
+        value_of_candles = 100000000
+        enter_after_candles = 3
     capital = 10000
     gap_today = 1
     intraday_capital = capital*5
